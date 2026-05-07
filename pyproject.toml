@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genie"
+version = "0.1.0"
+description = "GENIE — GE Intelligence Engine for IS300"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "voyageai>=0.3.2",
+    "supabase>=2.0.0",
+    "llama-index>=0.11.0",
+    "llama-index-vector-stores-supabase>=0.1.0",
+    "llama-index-embeddings-voyageai>=0.1.0",
+    "streamlit>=1.40.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "google-api-python-client>=2.100.0",
+    "youtube-transcript-api>=0.6.0",
+    "pypdf>=4.0.0",
+    "numpy>=1.26.0",
+    "pandas>=2.0.0",
+    "plotly>=5.18.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.6.0",
+]
+
+[tool.uv]
+dev-dependencies = ["pytest>=8.0.0", "ruff>=0.6.0"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N"]
+ignore = []
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
