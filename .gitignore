@@ -3,7 +3,7 @@
 .env.local
 .env.*.local
 .claude/
-.CLAUDE.md
+CLAUDE.md
 
 # Python
 __pycache__/

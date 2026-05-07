@@ -60,17 +60,3 @@ ruff check src/
 ```bash
 streamlit run src/app.py
 ```
-
-## Phase 1
-
-- T1: Project scaffold ✅
-- T2: Supabase schema + car profiles
-- T3: Embedding pipeline
-- T4: Query router + RAG engine
-- T5: Streamlit UI
-- T6: Integration tests + docs
-- T7: (Phase 2) PredictionEngine with TimesFM 2.5
-
-## Phase 2
-
-TimesFM 2.5 price forecasting (deferred until sufficient historical data).
