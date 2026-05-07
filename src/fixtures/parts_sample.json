@@ -1,0 +1,82 @@
+[
+  {
+    "part_number": "OEM-IGN-COIL-001",
+    "description": "Ignition Coil for 2JZ-GE",
+    "supplier": "Amayama",
+    "price_aud": 45.50,
+    "url": "https://amayama.com/part/ignition-coil-2jz",
+    "in_stock": true
+  },
+  {
+    "part_number": "DENSO-SPARK-PLUG",
+    "description": "Spark Plugs (set of 6) - Denso Iridium",
+    "supplier": "eBay AU",
+    "price_aud": 120.00,
+    "url": "https://ebay.com.au/spark-plugs-denso",
+    "in_stock": true
+  },
+  {
+    "part_number": "TOYOTA-OIL-FILTER",
+    "description": "Oil Filter 15600-31060",
+    "supplier": "Repco",
+    "price_aud": 18.99,
+    "url": "https://repco.com.au/oil-filter",
+    "in_stock": true
+  },
+  {
+    "part_number": "BOSCH-AIR-FILTER",
+    "description": "Engine Air Filter",
+    "supplier": "Sparesbox",
+    "price_aud": 35.00,
+    "url": "https://sparesbox.com.au/air-filter",
+    "in_stock": true
+  },
+  {
+    "part_number": "MANN-CABIN-FILTER",
+    "description": "Cabin Air Filter",
+    "supplier": "Amayama",
+    "price_aud": 42.00,
+    "url": "https://amayama.com/part/cabin-filter",
+    "in_stock": false
+  },
+  {
+    "part_number": "GATE-SERPENTINE-BELT",
+    "description": "Serpentine Belt Drive Belt",
+    "supplier": "eBay AU",
+    "price_aud": 65.00,
+    "url": "https://ebay.com.au/serpentine-belt",
+    "in_stock": true
+  },
+  {
+    "part_number": "ATE-BRAKE-PAD-FRONT",
+    "description": "Front Brake Pads (OEM)",
+    "supplier": "Repco",
+    "price_aud": 95.50,
+    "url": "https://repco.com.au/brake-pads",
+    "in_stock": true
+  },
+  {
+    "part_number": "BOSCH-BATTERY-2JZ",
+    "description": "Car Battery 80Ah",
+    "supplier": "Bunnings",
+    "price_aud": 180.00,
+    "url": "https://bunnings.com.au/battery",
+    "in_stock": true
+  },
+  {
+    "part_number": "YOKOHAMA-TYRE-215-45R17",
+    "description": "Yokohama Tyres 215/45R17 (single)",
+    "supplier": "Tyroola",
+    "price_aud": 110.00,
+    "url": "https://tyroola.com.au/yokohama",
+    "in_stock": true
+  },
+  {
+    "part_number": "COOLANT-TOYOTA-PINK",
+    "description": "Toyota Genuine Coolant (Pink) 2L",
+    "supplier": "Amayama",
+    "price_aud": 22.50,
+    "url": "https://amayama.com/part/coolant",
+    "in_stock": true
+  }
+]

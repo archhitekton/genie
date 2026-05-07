@@ -1,7 +1,3 @@
-import os
-
-import pytest
-
 from src.config import settings
 from src.db import get_client
 
